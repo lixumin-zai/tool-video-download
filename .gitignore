@@ -1,0 +1,8 @@
+*__pycache__
+*.DS_Store
+.env
+test/
+output/
+reque.py
+download.py
+thread_download.py
